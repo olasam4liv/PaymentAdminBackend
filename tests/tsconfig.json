@@ -1,0 +1,16 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "..",
+    "baseUrl": "../src",
+    "paths": {
+      "@config/*": ["config/*"],
+      "@modules/*": ["modules/*"],
+      "@middleware/*": ["middleware/*"],
+      "@infra/*": ["infrastructure/*"],
+      "@utils/*": ["utils/*"]
+    },
+    "types": ["node", "jest"]
+  },
+  "include": ["./**/*.ts", "../src/**/*.ts"]
+}
